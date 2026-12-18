@@ -1,0 +1,10 @@
+{
+  "id": "ME-07",
+  "version": "1.0",
+  "evidence": "synthetic computational pilot",
+  "question": "Can robust shaft support tuning reduce peak unbalance across tolerances?",
+  "design": "Single modal rotor with equal mass, alternative support stiffness and damping pairings. Compare nominal and minimax choices on held-out stiffness, damping and eccentricity by exact stationary-point search verified by a dense sweep.",
+  "primary_metric": "Peak displacement in micrometres and critical-speed margin.",
+  "reference": "https://ross.readthedocs.io/en/latest/references/generated/rotor/ross.Rotor.run_forced_response.html",
+  "scope": "Author-specified scenarios and parameters. Deterministic stress tests, no probabilistic or physical inference. Holdouts are design-excluded cases in the same codebase, not blinded external replications."
+}
